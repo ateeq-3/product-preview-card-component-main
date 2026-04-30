@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <title>Product preview card component</title>
+    <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@100;200;300;400;500;600;700;800;900&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+</head>
+<body class="bg-[#f7f1e6]">
+    <main class="flex flex-col md:flex-row justify-self-center items-stretch bg-[#ffffff] w-3/4 md:w-2/4 my-40 md:my-64 rounded-lg overflow-hidden">
+        <div class="md:w-1/2">
+            <img src="./images/image-product-mobile.jpg" alt="Gabrielle CHANEL Perfume" class="rounded-t-lg w-full h-full object-cover">
+        </div>
+        <div class="md:w-1/2 flex flex-col justify-between gap-6 p-6">
+            
+            <p class="font uppercase text-[#6c7890] text-sm tracking-[0.45em] font-semibold font-[Montserrat] ">Perfume</p>
+            <h1 class="font-[Fraunces] font-bold text-4xl">Gabrielle Essence Eau De Parfum</h1>
+            <p class="text-[grey] font-[Montserrat] font-semibold text-base">A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+            Perfumer-Creator for the House of CHANEL.</p>
+            
+            <div class="flex items-center gap-2"> 
+            <span class="font-bold text-4xl font-[Fraunces] text-[#3f836f] ">$149.99</span>  
+            <span class="font-[Montserrat] text-[grey] line-through pl-4">$169.99</span>
+            </div>
+        
+        <button class="bg-[#3f836f] flex flex-row items-center justify-center mb-4 h-14 gap-4 text-white font-semibold rounded-lg hover:bg-[#1a4236]">
+            <img src="./images/icon-cart.svg" alt="cart icon">
+            <span>Add to Cart</span>
+        </button>
+        </div>
+    </main>
+    <footer class="attribution my-8">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://wa.me/qr/CRP2CMF7X3FRO1">Ateeq.</a>.
+    </footer>
+</body>
+</html>
